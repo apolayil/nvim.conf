@@ -1,20 +1,12 @@
 # nvim.conf
 
-My Neovim config, built on [kickstart-modular.nvim](https://github.com/dam9000/kickstart-modular.nvim).
+Neovim config, built on [kickstart-modular.nvim](https://github.com/dam9000/kickstart-modular.nvim).
 
 ![Editor](images/editor.png)
 
 ![Telescope](images/telescope.png)
 
 ![Light theme](images/light.png)
-
-## Features
-
-- [Rosé Pine](https://github.com/rose-pine/neovim) theme that follows the system's light/dark mode
-- Plugins managed with the built-in `vim.pack`
-- LSP for C/C++, Python and Lua, installed through Mason
-- Fuzzy finding with Telescope
-- Motion hints with precognition.nvim
 
 ## Install
 
